@@ -1,0 +1,20 @@
+{
+  "2d8ab70f-851c-45da-ac41-bcee7b5f9592": [
+    {
+      "query": "What is project management?",
+      "relevant_ids": ["2d8ab70f-851c-45da-ac41-bcee7b5f9592_0"]
+    },
+    {
+      "query": "Define a project.",
+      "relevant_ids": ["2d8ab70f-851c-45da-ac41-bcee7b5f9592_3"]
+    },
+    {
+      "query": "What are the advantages of project management?",
+      "relevant_ids": ["2d8ab70f-851c-45da-ac41-bcee7b5f9592_2"]
+    },
+    {
+      "query": "What are project management knowledge areas?",
+      "relevant_ids": ["2d8ab70f-851c-45da-ac41-bcee7b5f9592_5"]
+    }
+  ]
+}
